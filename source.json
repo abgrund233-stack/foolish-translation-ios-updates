@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.0.35",
-          "buildVersion": "44",
+          "version": "1.0.36",
+          "buildVersion": "45",
           "minOSVersion": "17.0",
-          "date": "2026-11-29T09:32:25Z",
-          "size": 1953680,
-          "sha256": "7e6df2ce0608cd681c2627d05b1f899e23ed2661a212f948e4ff2fd5b46df0f6",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.35-44/FoolishTranslation.ipa",
-          "localizedDescription": "设置里的自动重试等待改为可手动输入秒数（1–3600），超时后强制取消并重试。"
+          "date": "2026-11-29T09:38:53Z",
+          "size": 1956085,
+          "sha256": "0292f883219dbd0fb2575f53af687a9d3306d67591800e0a798ad623d4c169c4",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.36-45/FoolishTranslation.ipa",
+          "localizedDescription": "设置新增“API 复核等待（秒）”，可单独设置复核的等待时间，到时自动取消并重新提交；初译等待可手动输入秒数。"
         }
       ],
       "appPermissions": {

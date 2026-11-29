@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.0.34",
-          "buildVersion": "43",
+          "version": "1.0.35",
+          "buildVersion": "44",
           "minOSVersion": "17.0",
-          "date": "2026-11-27T06:50:02Z",
-          "size": 1946247,
-          "sha256": "01ae34f29783b9e149ed91e19faf8fb5f5bc925ea46c2c2c9c6ae37148f5fe88",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.34-43/FoolishTranslation.ipa",
-          "localizedDescription": "默认使用 Gemini 3.8 Flash（中）。旧 3 Flash 的窗口和群设置自动迁移。「设置 → 连接」可启用全局备用 API，初译和 API 复核均可在超时或服务繁忙时切换一次。"
+          "date": "2026-11-29T09:32:25Z",
+          "size": 1953680,
+          "sha256": "7e6df2ce0608cd681c2627d05b1f899e23ed2661a212f948e4ff2fd5b46df0f6",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.35-44/FoolishTranslation.ipa",
+          "localizedDescription": "设置里的自动重试等待改为可手动输入秒数（1–3600），超时后强制取消并重试。"
         }
       ],
       "appPermissions": {

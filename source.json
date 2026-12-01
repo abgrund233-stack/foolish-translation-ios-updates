@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.0.38",
-          "buildVersion": "47",
+          "version": "1.0.39",
+          "buildVersion": "48",
           "minOSVersion": "17.0",
-          "date": "2026-11-30T04:14:59Z",
-          "size": 1953486,
-          "sha256": "69456c910b7132212a6e1b3bb50f4ea548360c88956cdc6d3c67554f5e9ca7dc",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.38-47/FoolishTranslation.ipa",
-          "localizedDescription": "修复长连接空闲后触发连接中断（-1005）的问题：主翻译与 API 复核断线时自动新建连接重连并纳入自动重试。"
+          "date": "2026-12-01T06:23:11Z",
+          "size": 1972589,
+          "sha256": "faf84695be94306aa6604f85c831b84a1ad5bcc0c3817afa676b3c420257a224",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.39-48/FoolishTranslation.ipa",
+          "localizedDescription": "整体提速：新增 Google 固定规则按需短效显式缓存（保持单条独立请求防串文）；空闲连接主动轮换消除 -1005 假死卡顿；Gemini 网页订正并行预热与收尾提速，并修复网页复核等待误沿用初译时间的问题。"
         }
       ],
       "appPermissions": {

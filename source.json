@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.0.40",
-          "buildVersion": "49",
+          "version": "1.0.41",
+          "buildVersion": "50",
           "minOSVersion": "17.0",
-          "date": "2026-12-01T07:27:16Z",
-          "size": 2028734,
-          "sha256": "b404ee1d888e25f28e90e3c5c1d219406610621e56fb7bcb833e764dd6674cd2",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.40-49/FoolishTranslation.ipa",
-          "localizedDescription": "每个群聊独立控制初译模型与思考等级；新增常驻悬浮回到顶端快捷按钮；精简窗口控制项，并在设置中新增「其他设置」子页（含 Google 固定规则显式缓存开关与存活时长、超时截断等待及高级参数）。"
+          "date": "2026-12-01T11:46:12Z",
+          "size": 2033846,
+          "sha256": "48343067bcdadbaf3edac5f358c6e4df29fbf5f074f1361f43817466e0440acd",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.41-50/FoolishTranslation.ipa",
+          "localizedDescription": "现在可以在「编辑当前群聊」中选择初译主模型、备用模型和思考等级。3.8 Flash 连续慢响应时，短文本可切到群备用；切到 4 Hydrogen 后沿用原思考等级。应用会在后台用最近一条备用已译完的短文本检测恢复，检测期间可以继续翻译。"
         }
       ],
       "appPermissions": {

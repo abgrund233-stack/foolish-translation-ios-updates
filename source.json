@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.0.39",
-          "buildVersion": "48",
+          "version": "1.0.40",
+          "buildVersion": "49",
           "minOSVersion": "17.0",
-          "date": "2026-12-01T06:23:11Z",
-          "size": 1972589,
-          "sha256": "faf84695be94306aa6604f85c831b84a1ad5bcc0c3817afa676b3c420257a224",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.39-48/FoolishTranslation.ipa",
-          "localizedDescription": "整体提速：新增 Google 固定规则按需短效显式缓存（保持单条独立请求防串文）；空闲连接主动轮换消除 -1005 假死卡顿；Gemini 网页订正并行预热与收尾提速，并修复网页复核等待误沿用初译时间的问题。"
+          "date": "2026-12-01T07:27:16Z",
+          "size": 2028734,
+          "sha256": "b404ee1d888e25f28e90e3c5c1d219406610621e56fb7bcb833e764dd6674cd2",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.40-49/FoolishTranslation.ipa",
+          "localizedDescription": "每个群聊独立控制初译模型与思考等级；新增常驻悬浮回到顶端快捷按钮；精简窗口控制项，并在设置中新增「其他设置」子页（含 Google 固定规则显式缓存开关与存活时长、超时截断等待及高级参数）。"
         }
       ],
       "appPermissions": {

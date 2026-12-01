@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.2",
-          "buildVersion": "52",
+          "version": "1.2.1",
+          "buildVersion": "53",
           "minOSVersion": "17.0",
-          "date": "2026-12-01T14:07:34Z",
-          "size": 2127623,
-          "sha256": "8f410a7599fad407c766030adffb23168b42e2766d23f0a1bff5addb713f80fc",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2-52/FoolishTranslation.ipa",
-          "localizedDescription": "重新整理窗口、复制按钮和设置，可分别复制初译和订正。新增全局主备模型、思考档位和超时切换设置，支持后台复测 3.8 恢复情况。iCloud 可上传全部、仅下载提示词或下载全部，新增浅紫、淡粉和东北大棉袄主题。"
+          "date": "2026-12-01T14:17:24Z",
+          "size": 2139972,
+          "sha256": "70588c9d5010ba6e14d76486af3d6b4a45c6bdb944bdffa642c38bd284db95ad",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2.1-53/FoolishTranslation.ipa",
+          "localizedDescription": "切换口语、表情或复核时，当前窗口会短暂显示开启或关闭状态。提示自动消失，可继续输入。"
         }
       ],
       "appPermissions": {

@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.0.41",
-          "buildVersion": "50",
+          "version": "1.2",
+          "buildVersion": "52",
           "minOSVersion": "17.0",
-          "date": "2026-12-01T11:46:12Z",
-          "size": 2033846,
-          "sha256": "48343067bcdadbaf3edac5f358c6e4df29fbf5f074f1361f43817466e0440acd",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.0.41-50/FoolishTranslation.ipa",
-          "localizedDescription": "现在可以在「编辑当前群聊」中选择初译主模型、备用模型和思考等级。3.8 Flash 连续慢响应时，短文本可切到群备用；切到 4 Hydrogen 后沿用原思考等级。应用会在后台用最近一条备用已译完的短文本检测恢复，检测期间可以继续翻译。"
+          "date": "2026-12-01T14:07:34Z",
+          "size": 2127623,
+          "sha256": "8f410a7599fad407c766030adffb23168b42e2766d23f0a1bff5addb713f80fc",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2-52/FoolishTranslation.ipa",
+          "localizedDescription": "重新整理窗口、复制按钮和设置，可分别复制初译和订正。新增全局主备模型、思考档位和超时切换设置，支持后台复测 3.8 恢复情况。iCloud 可上传全部、仅下载提示词或下载全部，新增浅紫、淡粉和东北大棉袄主题。"
         }
       ],
       "appPermissions": {

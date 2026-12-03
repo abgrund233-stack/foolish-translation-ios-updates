@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.2.1",
-          "buildVersion": "53",
+          "version": "1.2.2",
+          "buildVersion": "54",
           "minOSVersion": "17.0",
-          "date": "2026-12-01T14:17:24Z",
-          "size": 2139972,
-          "sha256": "70588c9d5010ba6e14d76486af3d6b4a45c6bdb944bdffa642c38bd284db95ad",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2.1-53/FoolishTranslation.ipa",
-          "localizedDescription": "切换口语、表情或复核时，当前窗口会短暂显示开启或关闭状态。提示自动消失，可继续输入。"
+          "date": "2026-12-03T01:12:00Z",
+          "size": 2193829,
+          "sha256": "0b05f544bbe999338075e41a39a062aefa8dd73371894f6f34932dd9a311d083",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2.2-54/FoolishTranslation.ipa",
+          "localizedDescription": "新增自定义语气。点语气选择旁的「新增」即可填写空白规则，设置名称和单字简称。原文开头或结尾出现语气名称时自动识别。通过 iCloud 可与 Mac 同步语气，下载全部包含自定义简称。修复 iPhone Duo 关闭窗口时确认框出现在屏幕底部的问题，现在会贴着点到的窗口卡片显示。"
         }
       ],
       "appPermissions": {

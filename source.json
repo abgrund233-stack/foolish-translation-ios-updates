@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.2.2",
-          "buildVersion": "54",
+          "version": "1.2.3",
+          "buildVersion": "55",
           "minOSVersion": "17.0",
-          "date": "2026-12-03T01:12:00Z",
-          "size": 2193829,
-          "sha256": "0b05f544bbe999338075e41a39a062aefa8dd73371894f6f34932dd9a311d083",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2.2-54/FoolishTranslation.ipa",
-          "localizedDescription": "新增自定义语气。点语气选择旁的「新增」即可填写空白规则，设置名称和单字简称。原文开头或结尾出现语气名称时自动识别。通过 iCloud 可与 Mac 同步语气，下载全部包含自定义简称。修复 iPhone Duo 关闭窗口时确认框出现在屏幕底部的问题，现在会贴着点到的窗口卡片显示。"
+          "date": "2026-12-03T01:30:04Z",
+          "size": 2234416,
+          "sha256": "36f983ec27b892ec2bf790bf8e36cc7cebdfb4064efb737ac3616490a6c84a4d",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2.3-55/FoolishTranslation.ipa",
+          "localizedDescription": "• 主 API 初译等待时，可点底部「切换备用」立即用备用 API 翻译当前窗口的这一条。下一条按原有设置选择模型。\n• 在「全局设置 → 其他设置」的「外观」中打开「翻译页按钮」，可分别显示或隐藏 21 个按钮，直板机和 Duo 均可使用。\n• 语气管理集中到「全局设置 → 通用提示词与语气 → 语气」。点入后即可新增语气、设置单字简称、编辑规则或删除语气。"
         }
       ],
       "appPermissions": {

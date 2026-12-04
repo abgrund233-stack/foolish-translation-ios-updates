@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.2.3",
-          "buildVersion": "55",
+          "version": "1.48",
+          "buildVersion": "56",
           "minOSVersion": "17.0",
-          "date": "2026-12-03T01:30:04Z",
-          "size": 2234416,
-          "sha256": "36f983ec27b892ec2bf790bf8e36cc7cebdfb4064efb737ac3616490a6c84a4d",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.2.3-55/FoolishTranslation.ipa",
-          "localizedDescription": "• 主 API 初译等待时，可点底部「切换备用」立即用备用 API 翻译当前窗口的这一条。下一条按原有设置选择模型。\n• 在「全局设置 → 其他设置」的「外观」中打开「翻译页按钮」，可分别显示或隐藏 21 个按钮，直板机和 Duo 均可使用。\n• 语气管理集中到「全局设置 → 通用提示词与语气 → 语气」。点入后即可新增语气、设置单字简称、编辑规则或删除语气。"
+          "date": "2026-12-04T10:16:42Z",
+          "size": 2312294,
+          "sha256": "33919abccd112ff5e817fc8fb71762382b3a22a010489eb951e80c023b6adc45",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.48-56/FoolishTranslation.ipa",
+          "localizedDescription": "「加表情」可单独使用，也可与语气写在开头或结尾，同一条手动关闭后继续编辑不会重新开启。新增可选的「关联 TG」，配合定制 TG Beta 1 使用，支持账号、群聊和话题绑定，译文可回填至原引用的空输入框。默认关闭，开启后请核对两端配对码。"
         }
       ],
       "appPermissions": {

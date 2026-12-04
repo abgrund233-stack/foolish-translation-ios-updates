@@ -12,14 +12,14 @@
       "iconURL": "https://abgrund233-stack.github.io/foolish-translation-ios-updates/icon.png",
       "versions": [
         {
-          "version": "1.48",
-          "buildVersion": "56",
+          "version": "1.49",
+          "buildVersion": "57",
           "minOSVersion": "17.0",
-          "date": "2026-12-04T10:16:42Z",
-          "size": 2312294,
-          "sha256": "33919abccd112ff5e817fc8fb71762382b3a22a010489eb951e80c023b6adc45",
-          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.48-56/FoolishTranslation.ipa",
-          "localizedDescription": "「加表情」可单独使用，也可与语气写在开头或结尾，同一条手动关闭后继续编辑不会重新开启。新增可选的「关联 TG」，配合定制 TG Beta 1 使用，支持账号、群聊和话题绑定，译文可回填至原引用的空输入框。默认关闭，开启后请核对两端配对码。"
+          "date": "2026-12-04T11:50:19Z",
+          "size": 2328181,
+          "sha256": "9e652d562b19916aba924031a907819d1b852d8c9f0ca4296f98c0e63c97572a",
+          "downloadURL": "https://github.com/abgrund233-stack/foolish-translation-ios-updates/releases/download/v1.49-57/FoolishTranslation.ipa",
+          "localizedDescription": "修复「填入 TG」按钮按下后文字看不清的问题。TG 绑定窗口可为每个聊天选择「无抬头默认语气」，有角色抬头时优先按抬头翻译。配合定制 TG Beta 3 使用时，在傻瓜里添加抬头或重译后仍可回填到同一条未改动的引用消息。仅填写草稿，不自动发送。"
         }
       ],
       "appPermissions": {
